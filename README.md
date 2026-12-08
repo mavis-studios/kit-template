@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/mavis-studios-mark.svg" width="96" alt="Mavis Studios logo"></p>
+
 # Kit name
 
 **One line: what this kit lets a person do, in plain words.**

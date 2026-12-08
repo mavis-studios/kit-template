@@ -1,0 +1,20 @@
+{
+  "schema": "kit-manifest/1",
+  "kit": "KIT-NNN",
+  "name": "kit-name",
+  "version": "0.1.0",
+  "released": "YYYY-MM-DD",
+  "status": "alpha",
+  "summary": "One sentence, plain words.",
+  "requires": {
+    "tool-name": "minimum version, or what it is for"
+  },
+  "skills": {
+    "example-skill": "One line"
+  },
+  "models": {},
+  "planned": {
+    "0.2.0": []
+  },
+  "evidence": "docs/evidence.md"
+}

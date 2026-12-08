@@ -4,6 +4,8 @@
 
 **One line: what this kit lets a person do, in plain words.**
 
+**Version 0.1.0** (YYYY-MM-DD) · [Download](../../releases/latest) · [What changed](CHANGELOG.md)
+
 > **Status: alpha (v0.1.0).** Say what has been tested and what has not. Link to [docs/evidence.md](docs/evidence.md).
 
 <!-- Kit template from Mavis Studios. Replace every section below. Keep the headings and their order. Delete this comment. -->
